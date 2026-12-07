@@ -60,39 +60,39 @@ foreign {
     func FfiGeoLocationManagerOnContinuousLocationRequest(request: CJContinuousLocationRequest,
         callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffLocationChange(callbackId: Int64): Int32
+    func FfiGeoLocationManagerOffLocationChangeV2(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffLocationChangeAll(): Int32
+    func FfiGeoLocationManagerOffLocationChangeAllV2(): Int32
 
     func FfiGeoLocationManagerOnLocationError(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffLocationError(callbackId: Int64): Int32
+    func FfiGeoLocationManagerOffLocationErrorV2(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffLocationErrorAll(): Int32
+    func FfiGeoLocationManagerOffLocationErrorAllV2(): Int32
 
     func FfiGeoLocationManagerOnLocationEnabledChange(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffLocationEnabledChange(callbackId: Int64): Int32
+    func FfiGeoLocationManagerOffLocationEnabledChangeV2(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffLocationEnabledChangeAll(): Int32
+    func FfiGeoLocationManagerOffLocationEnabledChangeAllV2(): Int32
 
     func FfiGeoLocationManagerOnCountryCodeChange(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffCountryCodeChange(callbackId: Int64): Int32
+    func FfiGeoLocationManagerOffCountryCodeChangeV2(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffCountryCodeChangeAll(): Int32
+    func FfiGeoLocationManagerOffCountryCodeChangeAllV2(): Int32
 
     func FfiGeoLocationManagerOnSatelliteStatusChange(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffSatelliteStatusChange(callbackId: Int64): Int32
+    func FfiGeoLocationManagerOffSatelliteStatusChangeV2(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffSatelliteStatusChangeAll(): Int32
+    func FfiGeoLocationManagerOffSatelliteStatusChangeAllV2(): Int32
 
     func FfiGeoLocationManagerOnNmeaMessage(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffNmeaMessage(callbackId: Int64): Int32
+    func FfiGeoLocationManagerOffNmeaMessageV2(callbackId: Int64): Int32
 
-    func FfiGeoLocationManagerOffNmeaMessageAll(): Int32
+    func FfiGeoLocationManagerOffNmeaMessageAllV2(): Int32
 
     func FfiGeoLocationManagerGetGeofenceSupportedCoordTypes(errCode: CPointer<Int32>): CArrI32
 

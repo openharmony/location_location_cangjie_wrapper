@@ -332,8 +332,10 @@ public func onLocationChange(request: ContinuousLocationRequest, callback: Callb
 ]
 public func offLocationChange(callback!: ?Callback1Argument<Location> = None): Unit {
     match (callback) {
-        case Some(value) => off(LOCATION_CALLBACKS, value, FfiGeoLocationManagerOffLocationChange)
-        case None => offAll(LOCATION_CALLBACKS, FfiGeoLocationManagerOffLocationChangeAll)
+        case Some(value) => off(LOCATION_CALLBACKS, value,
+            FfiGeoLocationManagerOffLocationChangeV2)
+        case None => offAll(LOCATION_CALLBACKS,
+            FfiGeoLocationManagerOffLocationChangeAllV2)
     }
 }
 
@@ -391,8 +393,10 @@ public func onLocationError(callback: Callback1Argument<LocationError>): Unit {
 ]
 public func offLocationError(callback!: ?Callback1Argument<LocationError> = None): Unit {
     match (callback) {
-        case Some(value) => off(LOCATION_ERROR_CALLBACKS, value, FfiGeoLocationManagerOffLocationError)
-        case None => offAll(LOCATION_ERROR_CALLBACKS, FfiGeoLocationManagerOffLocationErrorAll)
+        case Some(value) => off(LOCATION_ERROR_CALLBACKS, value,
+            FfiGeoLocationManagerOffLocationErrorV2)
+        case None => offAll(LOCATION_ERROR_CALLBACKS,
+            FfiGeoLocationManagerOffLocationErrorAllV2)
     }
 }
 
@@ -443,8 +447,10 @@ public func onLocationEnabledChange(callback: Callback1Argument<Bool>): Unit {
 ]
 public func offLocationEnabledChange(callback!: ?Callback1Argument<Bool> = None): Unit {
     match (callback) {
-        case Some(value) => off(LOCATION_ENABLED_CALLBACKS, value, FfiGeoLocationManagerOffLocationEnabledChange)
-        case None => offAll(LOCATION_ENABLED_CALLBACKS, FfiGeoLocationManagerOffLocationEnabledChangeAll)
+        case Some(value) => off(LOCATION_ENABLED_CALLBACKS, value,
+            FfiGeoLocationManagerOffLocationEnabledChangeV2)
+        case None => offAll(LOCATION_ENABLED_CALLBACKS,
+            FfiGeoLocationManagerOffLocationEnabledChangeAllV2)
     }
 }
 
@@ -495,7 +501,6 @@ public func onSatelliteStatusChange(callback: Callback1Argument<SatelliteStatusI
  * @throws { BusinessException } 801 - Capability not supported. Failed to call
  *     ${geoLocationManager.offSatelliteStatusChange} due to limited device capabilities.
  * @throws { BusinessException } 3301000 - The location service is unavailable.
- * @throws { BusinessException } 3301100 - The location switch is off.
  */
 @!APILevel[
     since: "26.1.0",
@@ -505,8 +510,10 @@ public func onSatelliteStatusChange(callback: Callback1Argument<SatelliteStatusI
 ]
 public func offSatelliteStatusChange(callback!: ?Callback1Argument<SatelliteStatusInfo> = None): Unit {
     match (callback) {
-        case Some(value) => off(SATELLITE_STATUS_CALLBACKS, value, FfiGeoLocationManagerOffSatelliteStatusChange)
-        case None => offAll(SATELLITE_STATUS_CALLBACKS, FfiGeoLocationManagerOffSatelliteStatusChangeAll)
+        case Some(value) => off(SATELLITE_STATUS_CALLBACKS, value,
+            FfiGeoLocationManagerOffSatelliteStatusChangeV2)
+        case None => offAll(SATELLITE_STATUS_CALLBACKS,
+            FfiGeoLocationManagerOffSatelliteStatusChangeAllV2)
     }
 }
 
@@ -563,7 +570,6 @@ public func onNmeaMessage(callback: Callback1Argument<String>): Unit {
  * @throws { BusinessException } 801 - Capability not supported. Failed to call
  *     ${geoLocationManager.offNmeaMessage} due to limited device capabilities.
  * @throws { BusinessException } 3301000 - The location service is unavailable.
- * @throws { BusinessException } 3301100 - The location switch is off.
  */
 @!APILevel[
     since: "26.1.0",
@@ -573,8 +579,10 @@ public func onNmeaMessage(callback: Callback1Argument<String>): Unit {
 ]
 public func offNmeaMessage(callback!: ?Callback1Argument<String> = None): Unit {
     match (callback) {
-        case Some(value) => off(NMEA_MESSAGE_CALLBACKS, value, FfiGeoLocationManagerOffNmeaMessage)
-        case None => offAll(NMEA_MESSAGE_CALLBACKS, FfiGeoLocationManagerOffNmeaMessageAll)
+        case Some(value) => off(NMEA_MESSAGE_CALLBACKS, value,
+            FfiGeoLocationManagerOffNmeaMessageV2)
+        case None => offAll(NMEA_MESSAGE_CALLBACKS,
+            FfiGeoLocationManagerOffNmeaMessageAllV2)
     }
 }
 
@@ -627,8 +635,10 @@ public func onCountryCodeChange(callback: Callback1Argument<CountryCode>): Unit 
 ]
 public func offCountryCodeChange(callback!: ?Callback1Argument<CountryCode> = None): Unit {
     match (callback) {
-        case Some(value) => off(COUNTRY_CODE_CALLBACKS, value, FfiGeoLocationManagerOffCountryCodeChange)
-        case None => offAll(COUNTRY_CODE_CALLBACKS, FfiGeoLocationManagerOffCountryCodeChangeAll)
+        case Some(value) => off(COUNTRY_CODE_CALLBACKS, value,
+            FfiGeoLocationManagerOffCountryCodeChangeV2)
+        case None => offAll(COUNTRY_CODE_CALLBACKS,
+            FfiGeoLocationManagerOffCountryCodeChangeAllV2)
     }
 }
 
